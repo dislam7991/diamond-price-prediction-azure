@@ -1,0 +1,25 @@
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.17.1
+scikit-learn==1.7.2
+joblib==1.6.0
+pyyaml==6.0.3
+pytest==9.1.1
+black==26.5.1
+ruff==0.16.5
+setuptools==84.0.0
+pip==26.2.1
+dvc==3.67.1
+pandera[pandas]==0.33.1
+mlflow==3.16.1
+sqlalchemy==2.0.54
+
+# API and batch serving
+fastapi==0.143.0
+pydantic==2.13.5
+uvicorn==0.54.0
+httpx==0.28.1
+
+
+prometheus-fastapi-instrumentator==8.1.0
+evidently==0.7.23

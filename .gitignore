@@ -1,0 +1,30 @@
+/.venv
+.env
+.env.*
+__pycache__/
+models/*
+!models/metrics.json
+!models/champion.json
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+# MLflow: local tracking database and model files. Never commit them.
+mlflow.db
+mlartifacts/
+mlruns/
+
+# Local prediction records and generated reports.
+monitoring/state/
+monitoring/reports/
+monitoring/traffic/
+/.dbt-env
+/.airflow-env
+.airflow/
+dbt/target/
+dbt/logs/
+dbt/.user.yml
+dbt/*.duckdb*
+docs/decisions/
+*.sqlite3*

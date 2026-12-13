@@ -1,0 +1,6 @@
+name: diamonds
+version: '1.0.0'
+profile: diamonds
+models:
+  diamonds:
+    +materialized: table

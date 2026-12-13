@@ -1,0 +1,11 @@
+seed: 42
+test_size: 0.2
+model:
+  name: HistGradientBoosting
+  params:
+    max_iter: 400
+    learning_rate: 0.05
+    max_depth: null
+quality_gate:
+  max_mae: 300
+  min_r2: 0.98

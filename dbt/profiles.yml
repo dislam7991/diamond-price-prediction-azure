@@ -1,0 +1,9 @@
+diamonds:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: diamonds.duckdb
+      threads: 1
+      settings:
+        preserve_insertion_order: true

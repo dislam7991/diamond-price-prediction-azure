@@ -1,0 +1,18 @@
+version: 2
+models:
+  - name: stg_diamonds
+    description: One row per input line, including duplicates and zero dimensions.
+    columns:
+      - name: price
+        data_tests: [not_null]
+  - name: training_diamonds
+    description: One row per distinct valid observation, before the seeded split.
+    columns:
+      - name: source_row
+        data_tests: [unique, not_null]
+      - name: cut
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Fair', 'Good', 'Very Good', 'Premium', 'Ideal']
